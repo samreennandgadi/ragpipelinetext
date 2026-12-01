@@ -1,0 +1,22 @@
+
+DOCUMENT: PYTHON PROGRAMMING
+
+Python is a high-level, interpreted, general-purpose programming language. It is widely used in web development, automation, data science, artificial intelligence and machine learning.
+
+Variables are names used to store values in a program. Python is dynamically typed, which means the programmer does not need to declare the variable type explicitly.
+
+Python supports several built-in data types. Common numeric types include int, float and complex. The str type represents text. The bool type represents True or False values.
+
+A list is an ordered and mutable collection. A tuple is an ordered and immutable collection. A set stores unique elements. A dictionary stores information in key-value pairs.
+
+Conditional statements allow a program to make decisions. Python uses if, elif and else for conditional execution.
+
+Loops are used to repeat instructions. A for loop iterates over a sequence, while a while loop executes as long as a condition remains true.
+
+Functions are reusable blocks of code. They are created using the def keyword. Functions improve modularity, code reuse and maintainability.
+
+Python supports object-oriented programming. A class is a blueprint for creating objects. An object is an instance of a class. The main OOP principles are encapsulation, inheritance, polymorphism and abstraction.
+
+Exception handling allows a program to manage runtime errors. Python uses try, except, else and finally blocks.
+
+Python modules are files containing reusable Python code. Packages organize related modules into directories.

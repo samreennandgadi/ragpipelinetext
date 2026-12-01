@@ -1,0 +1,30 @@
+
+DOCUMENT: RETRIEVAL AUGMENTED GENERATION
+
+Retrieval Augmented Generation, commonly called RAG, is an AI architecture that combines information retrieval with large language model generation.
+
+RAG allows a language model to answer questions using external knowledge sources such as documents, PDFs, databases and websites.
+
+The RAG pipeline typically contains document ingestion, preprocessing, chunking, embedding generation, vector database storage, retrieval, prompt construction and response generation.
+
+Document ingestion is the process of loading information from different sources. Preprocessing removes unnecessary spaces, unwanted characters and empty lines.
+
+Chunking divides large documents into smaller text sections. Chunk size determines how much text is included in each section. Chunk overlap preserves some information between neighbouring chunks.
+
+An embedding is a numerical vector representation of text. Embeddings capture semantic meaning and help identify related information.
+
+Gemini Embedding 2 is a Google embedding model that supports text, images, video, audio and documents. It can generate vectors with dimensions from 128 to 3072.
+
+A vector database stores embeddings and associated metadata. ChromaDB, FAISS, Qdrant and PostgreSQL with pgvector are examples of vector storage technologies.
+
+Metadata provides additional information about a document chunk. Useful metadata includes source filename, page number, chunk identifier and document type.
+
+Semantic search retrieves information based on meaning rather than requiring exact keyword matches. Similarity measures such as cosine similarity can compare vectors.
+
+The retrieval process converts a user query into an embedding and searches for nearby vectors in the vector database. The top K most relevant chunks are returned.
+
+Prompt construction combines the user question with retrieved context. A large language model uses this context to generate a grounded answer.
+
+Citations identify the source documents used to generate an answer. They help users verify where information originated.
+
+RAG can reduce unsupported answers by grounding the language model in retrieved information. However, retrieval quality depends on document quality, chunk size, embedding quality and search configuration.
